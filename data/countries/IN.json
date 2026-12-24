@@ -1,0 +1,57 @@
+{
+  "code": "IN",
+  "name": "India",
+  "currency": "INR",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "job_boards": [
+    "Naukri",
+    "LinkedIn",
+    "Instahyre",
+    "Cutshort",
+    "Wellfound",
+    "company career pages"
+  ],
+  "ats_presence": {
+    "greenhouse": "MNC tech offices",
+    "lever": "startups",
+    "workday": "MNCs",
+    "smartrecruiters": "some",
+    "custom": "Naukri and Indian ATS like Darwinbox, Keka common"
+  },
+  "visa_routes": [
+    {
+      "route": "Citizen / OCI",
+      "summary": "Citizens and OCI holders work freely, no sponsorship question."
+    },
+    {
+      "route": "Employment visa",
+      "summary": "For foreign nationals: employer sponsored, salary floor applies (about USD 25,000/year, approximate), FRRO registration."
+    },
+    {
+      "route": "Remote for foreign employer",
+      "summary": "Common: Indian resident employed via EOR or contractor; tax residency and FEMA rules apply, get advice."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "visa sponsorship",
+      "work permit support"
+    ],
+    "no": [
+      "indian citizens only",
+      "only candidates based in india"
+    ]
+  },
+  "salary_norms_source": "AmbitionBox, Glassdoor India, Levels.fyi India; CTC quoted annual, in-hand differs, check breakup",
+  "resume_conventions": {
+    "photo": false,
+    "length": "1-2 pages",
+    "date_format": "MM/YYYY",
+    "notes": "Photo optional and fading in tech; declaration and personal details sections are legacy, skip for MNC/startup roles."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

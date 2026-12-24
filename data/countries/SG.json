@@ -1,0 +1,60 @@
+{
+  "code": "SG",
+  "name": "Singapore",
+  "currency": "SGD",
+  "languages": [
+    "en"
+  ],
+  "job_boards": [
+    "LinkedIn",
+    "JobStreet",
+    "MyCareersFuture (government)",
+    "Indeed Singapore",
+    "NodeFlair (tech)"
+  ],
+  "ats_presence": {
+    "greenhouse": "tech MNC",
+    "lever": "some",
+    "workday": "large employers",
+    "smartrecruiters": "some",
+    "custom": "JobStreet and local boards"
+  },
+  "visa_routes": [
+    {
+      "route": "Employment Pass",
+      "summary": "Employer sponsored, salary threshold about SGD 5,600/month rising with age, COMPASS points framework. Approximate, check MOM."
+    },
+    {
+      "route": "S Pass",
+      "summary": "Mid-skilled, quota and levy apply."
+    },
+    {
+      "route": "ONE Pass",
+      "summary": "Top talent, SGD 30,000/month or outstanding achievements, employer-flexible."
+    },
+    {
+      "route": "Tech.Pass",
+      "summary": "Established tech leaders, limited slots."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "employment pass sponsorship",
+      "ep sponsorship",
+      "visa sponsorship"
+    ],
+    "no": [
+      "singaporeans and prs only",
+      "must have right to work in singapore without sponsorship"
+    ]
+  },
+  "salary_norms_source": "MOM occupational wage data, NodeFlair, Robert Walters SG guide",
+  "resume_conventions": {
+    "photo": false,
+    "length": "1-2 pages",
+    "date_format": "MM/YYYY",
+    "notes": "State residency status (citizen/PR/EP holder) plainly; employers must consider fair consideration framework."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

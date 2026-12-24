@@ -1,0 +1,62 @@
+{
+  "code": "AU",
+  "name": "Australia",
+  "currency": "AUD",
+  "languages": [
+    "en"
+  ],
+  "job_boards": [
+    "Seek (dominant)",
+    "LinkedIn",
+    "Indeed Australia",
+    "Jora"
+  ],
+  "ats_presence": {
+    "greenhouse": "tech",
+    "lever": "some",
+    "workday": "large employers",
+    "smartrecruiters": "some",
+    "custom": "Seek and local ATS common"
+  },
+  "visa_routes": [
+    {
+      "route": "482 Skills in Demand (TSS successor)",
+      "summary": "Employer sponsored, occupation on skills list, salary threshold (TSMIT about AUD 76,515, approximate, check Home Affairs)."
+    },
+    {
+      "route": "485 Temporary Graduate",
+      "summary": "Post-study work 2-3 years depending on qualification and region."
+    },
+    {
+      "route": "189/190 skilled migration",
+      "summary": "Points-tested permanent residence, invitation rounds."
+    },
+    {
+      "route": "Working Holiday 417/462",
+      "summary": "Youth mobility, employer limits apply."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "visa sponsorship",
+      "482 sponsorship",
+      "sponsorship available"
+    ],
+    "no": [
+      "must have full working rights in australia",
+      "australian citizens only",
+      "baseline clearance",
+      "nv1",
+      "nv2"
+    ]
+  },
+  "salary_norms_source": "Seek salary insights, Hays Salary Guide AU, ABS",
+  "resume_conventions": {
+    "photo": false,
+    "length": "2-3 pages accepted",
+    "date_format": "MM/YYYY",
+    "notes": "Longer resumes tolerated than US. State work rights and visa subclass plainly."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

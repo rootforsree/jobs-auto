@@ -1,0 +1,66 @@
+{
+  "code": "DE",
+  "name": "Germany",
+  "currency": "EUR",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "job_boards": [
+    "LinkedIn",
+    "StepStone",
+    "Indeed Germany",
+    "Arbeitsagentur Jobboerse",
+    "Berlin Startup Jobs",
+    "Honeypot"
+  ],
+  "ats_presence": {
+    "personio": "very high, German SMB and scaleups",
+    "greenhouse": "international tech",
+    "lever": "some",
+    "teamtailor": "growing",
+    "smartrecruiters": "enterprise",
+    "recruitee": "startups"
+  },
+  "visa_routes": [
+    {
+      "route": "EU Blue Card",
+      "summary": "Degree plus job offer above salary threshold (about EUR 48,300 general, lower for shortage occupations, approximate 2026, check BAMF). Fastest skilled route."
+    },
+    {
+      "route": "Opportunity Card (Chancenkarte)",
+      "summary": "Points-based job-seeker residence, part-time work allowed while searching."
+    },
+    {
+      "route": "Skilled worker residence (18a/18b)",
+      "summary": "Recognized qualification plus job offer; recognition via anabin/ZAB."
+    },
+    {
+      "route": "EU citizen",
+      "summary": "Free movement, no permit."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "visa sponsorship",
+      "blue card",
+      "relocation support",
+      "work permit support"
+    ],
+    "no": [
+      "only eu citizens",
+      "arbeitserlaubnis erforderlich",
+      "fluent german required",
+      "muttersprachlich"
+    ]
+  },
+  "salary_norms_source": "StepStone Gehaltsreport, Glassdoor DE, Bundesagentur Entgeltatlas",
+  "resume_conventions": {
+    "photo": false,
+    "length": "1-2 pages",
+    "date_format": "MM.YYYY",
+    "notes": "Photo was traditional, now optional and increasingly skipped in tech. Lebenslauf tabular format still common outside startups. Certificates (Zeugnisse) may be requested."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

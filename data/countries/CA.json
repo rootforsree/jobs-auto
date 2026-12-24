@@ -1,0 +1,61 @@
+{
+  "code": "CA",
+  "name": "Canada",
+  "currency": "CAD",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "job_boards": [
+    "LinkedIn",
+    "Indeed Canada",
+    "Job Bank (government)",
+    "Wellfound",
+    "Workopolis"
+  ],
+  "ats_presence": {
+    "greenhouse": "tech",
+    "lever": "tech",
+    "ashby": "startups",
+    "workday": "large employers",
+    "bamboohr": "SMB common"
+  },
+  "visa_routes": [
+    {
+      "route": "PGWP",
+      "summary": "Post-graduation work permit up to 3 years after Canadian study, open work permit, no sponsor."
+    },
+    {
+      "route": "Express Entry",
+      "summary": "Points-based permanent residence (FSW/CEC); job offer points rules changed 2025, check IRCC. Approximate."
+    },
+    {
+      "route": "LMIA work permit / Global Talent Stream",
+      "summary": "Employer LMIA then work permit; GTS fast-tracks listed tech occupations in about 2 weeks processing target."
+    },
+    {
+      "route": "IEC working holiday",
+      "summary": "Youth mobility for listed countries, open permit."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "lmia",
+      "work permit support",
+      "global talent stream"
+    ],
+    "no": [
+      "must be legally entitled to work in canada",
+      "canadian citizens and permanent residents only"
+    ]
+  },
+  "salary_norms_source": "Job Bank wage reports by occupation and region, Levels.fyi Canada",
+  "resume_conventions": {
+    "photo": false,
+    "length": "1-2 pages",
+    "date_format": "MM/YYYY",
+    "notes": "No photo. French helps for Quebec and federal roles; state language levels honestly."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

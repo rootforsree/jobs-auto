@@ -1,0 +1,76 @@
+{
+  "code": "US",
+  "name": "United States",
+  "currency": "USD",
+  "languages": [
+    "en"
+  ],
+  "job_boards": [
+    "LinkedIn",
+    "Indeed",
+    "Wellfound",
+    "Welcome to the Jungle",
+    "company Greenhouse/Lever/Ashby boards"
+  ],
+  "ats_presence": {
+    "greenhouse": "very high in tech",
+    "lever": "high",
+    "ashby": "high, startups",
+    "workday": "dominant at large employers",
+    "smartrecruiters": "high volume",
+    "workable": "mid",
+    "icims": "legacy large",
+    "taleo": "legacy large"
+  },
+  "visa_routes": [
+    {
+      "route": "F-1 OPT / STEM OPT",
+      "summary": "12 months OPT, plus 24 months STEM extension with E-Verify employer and Form I-983. Cap-gap covers H-1B lottery gap."
+    },
+    {
+      "route": "H-1B cap-subject",
+      "summary": "Annual lottery registration in March, employer sponsored, specialty occupation. Transfer between employers needs new petition, no lottery."
+    },
+    {
+      "route": "H-1B cap-exempt",
+      "summary": "Universities, nonprofit research, government research: no lottery, file any time."
+    },
+    {
+      "route": "L-1 / O-1 / TN",
+      "summary": "Intracompany transfer, extraordinary ability, TN for Canada/Mexico professionals."
+    },
+    {
+      "route": "Green card EB-2/EB-3",
+      "summary": "Employer PERM labor certification then I-140; India/China waits are long. Approximate, check State Dept visa bulletin."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "visa sponsorship available",
+      "will sponsor",
+      "sponsorship for this role",
+      "e-verify"
+    ],
+    "no": [
+      "without sponsorship now or in the future",
+      "must be authorized to work in the us without",
+      "us citizens only",
+      "security clearance required",
+      "green card holders only"
+    ]
+  },
+  "salary_norms_source": "Levels.fyi for tech, BLS OEWS for general; postings in CA/NY/CO/WA must show ranges by law",
+  "resume_conventions": {
+    "photo": false,
+    "length": "1 page early career, 2 pages senior",
+    "date_format": "MM/YYYY",
+    "notes": "No photo, no age, no marital status. ATS single column."
+  },
+  "data_files": [
+    "data/h1b_sponsors.json",
+    "data/opt_friendly.json",
+    "data/workauth_signals.py"
+  ],
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

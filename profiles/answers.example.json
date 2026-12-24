@@ -1,0 +1,16 @@
+{
+    "_comment": "EXAMPLE ONLY. Copy this file to profiles/<firstname>.answers.json and fill real values, or let onboard.py write it. The engine merges it into every queued packet as answer_bank and form_fields. Empty values never erase profile values.",
+    "current_company": "",
+    "eeo_decline": true,
+    "github_url": "",
+    "hear_about_us": "Company careers page",
+    "how_heard": "Company careers page",
+    "linkedin_url": "",
+    "notice_period": "2 weeks",
+    "relocation": false,
+    "remote_preference": "Remote US",
+    "salary_expectation": "",
+    "salary_expectation_note": "Do not invent a salary number. If salary_expectation is set, use it exactly as written. If it is blank and a form requires a number, leave that application for human review.",
+    "sponsorship_needed": false,
+    "work_authorization": "Authorized to work in the US"
+}

@@ -1,0 +1,66 @@
+{
+  "code": "GB",
+  "name": "United Kingdom",
+  "currency": "GBP",
+  "languages": [
+    "en"
+  ],
+  "job_boards": [
+    "LinkedIn",
+    "Indeed UK",
+    "Reed",
+    "Totaljobs",
+    "Welcome to the Jungle",
+    "Otta"
+  ],
+  "ats_presence": {
+    "greenhouse": "tech",
+    "lever": "tech",
+    "ashby": "startups",
+    "workday": "large employers",
+    "smartrecruiters": "high",
+    "teamtailor": "growing",
+    "personio": "EU-linked firms"
+  },
+  "visa_routes": [
+    {
+      "route": "Skilled Worker",
+      "summary": "Employer must hold sponsor licence; job on eligible occupations list; salary threshold about GBP 41,700 or going rate (approximate, changed 2025, check gov.uk)."
+    },
+    {
+      "route": "Graduate visa",
+      "summary": "2 years after UK degree (3 for PhD), no sponsor needed; switch to Skilled Worker later."
+    },
+    {
+      "route": "Global Talent / Youth Mobility / Ancestry",
+      "summary": "Endorsement route for tech talent; youth mobility for listed countries; ancestry for Commonwealth with UK grandparent."
+    },
+    {
+      "route": "EU Settlement Scheme",
+      "summary": "Pre-2021 residents; settled status works freely."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "visa sponsorship available",
+      "skilled worker sponsorship",
+      "sponsor licence"
+    ],
+    "no": [
+      "must have right to work in the uk without sponsorship",
+      "no sponsorship available",
+      "british citizens only",
+      "sc clearance",
+      "dv clearance"
+    ]
+  },
+  "salary_norms_source": "ITJobsWatch, Glassdoor UK, ONS ASHE",
+  "resume_conventions": {
+    "photo": false,
+    "length": "2 pages standard",
+    "date_format": "MM/YYYY",
+    "notes": "Called a CV. No photo. Right-to-work line helps immigrants state status plainly."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}

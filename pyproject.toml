@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobs-auto"
+version = "0.1.0"
+description = "Daily auto-apply pipeline for any job seeker: scan public job boards, tailor resume per job, track applications and replies. Local-first, consent-gated."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+tailor = ["reportlab", "pypdf"]
+
+[project.scripts]
+jobs-auto-onboard = "onboard:main"
+
+[tool.setuptools]
+py-modules = ["onboard", "engine"]

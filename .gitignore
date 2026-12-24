@@ -1,0 +1,14 @@
+venv/
+*/venv/
+tracker.db
+outreach/outreach.db
+queue/*
+summaries/
+tailored/
+profiles/*.json
+!profiles/EXAMPLE.json
+!profiles/answers.example.json
+vault/
+__pycache__/
+*.pyc
+*.log

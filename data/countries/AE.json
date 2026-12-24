@@ -1,0 +1,58 @@
+{
+  "code": "AE",
+  "name": "United Arab Emirates",
+  "currency": "AED",
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "job_boards": [
+    "LinkedIn",
+    "Bayt",
+    "Naukrigulf",
+    "Indeed UAE",
+    "GulfTalent"
+  ],
+  "ats_presence": {
+    "greenhouse": "international tech",
+    "lever": "some",
+    "workday": "large groups",
+    "smartrecruiters": "some",
+    "custom": "Bayt and Naukrigulf postings common"
+  },
+  "visa_routes": [
+    {
+      "route": "Employment visa",
+      "summary": "Employer sponsors residence visa and work permit; salary usually tax-free; end-of-service gratuity applies."
+    },
+    {
+      "route": "Golden Visa",
+      "summary": "10-year residence for skilled professionals meeting salary/qualification criteria (about AED 30,000/month for professionals, approximate). Self-sponsored."
+    },
+    {
+      "route": "Green Visa / remote work visa",
+      "summary": "5-year self-sponsored for freelancers/skilled; 1-year virtual work residence for foreign employer income."
+    }
+  ],
+  "sponsorship_signal_phrases": {
+    "yes": [
+      "visa provided",
+      "employment visa",
+      "relocation to dubai"
+    ],
+    "no": [
+      "uae nationals only",
+      "emiratisation",
+      "must be based in uae with own visa"
+    ]
+  },
+  "salary_norms_source": "Bayt salary survey, GulfTalent, Robert Half UAE guide; packages split basic/housing/transport, compare total",
+  "resume_conventions": {
+    "photo": true,
+    "length": "1-2 pages",
+    "date_format": "MM/YYYY",
+    "notes": "Photo and nationality/visa status commonly expected outside Western tech firms; omit photo for international tech postings if preferred."
+  },
+  "verified": "2026-12-23",
+  "note": "Facts sourced from official immigration pages and board help pages Dec 2026; salary norms are pointers, not numbers, check the source before quoting. Marked approximate where law or practice shifts often."
+}
